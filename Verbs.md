@@ -1,8 +1,10 @@
 
 
-Aspect
+# Aspect
 
-Aspect is expressed using internal inflection and reduplication. Marked form indicates perfective. Reduplicated form indicates progressive.
+Aspect is expressed using vowel shift and reduplication. Marked form indicates perfective. Reduplicated form indicates progressive.
+
+Progressive
 
 Hva så med markert reduplikativ?
 
