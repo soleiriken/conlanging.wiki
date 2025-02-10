@@ -8,14 +8,14 @@ a, á, e, é/éi/i, eu, éu, o, ó/óu/u
 
 ### Fonetisk
 
-|              | Fremre       | Sentralt      | Bakre        |
+|              | Fremre urunda | Fremdre runda       | Bakre   |
 |--------------|-------------|--------------|-------------|
-| **Lukket**        | i:  y:     |        |   u:       |
+| **Lukket**        | i:      |  y:      |   u:       |
 | **Nesten lukket** | ɪ      |              | ʊ         |
-| **Halvåpen-lukket** | e:  ø:  | ɘ  ɵ        |   o       |
-| **Halvåpen** | ɛ  œ      | ɜ  ɞ        | ʌ  ɔ       |
-| **Åpen-halvåpen** | æ        |              | ɐ         |
-| **Åpen**    | a        | ɑ            | ɒ         |
+| **Halvåpen-lukket** | e:    | ø:       |   o       |
+| **Halvåpen** | ɛ        | œ       | ʌ  ɔ       |
+| **Åpen-halvåpen** |      |      æ           | ɐ         |
+| **Åpen**    | a        |          | ɒ         |
 
 
 ### Fonologisk
