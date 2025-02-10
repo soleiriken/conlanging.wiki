@@ -6,7 +6,7 @@
 
 a, á, e, é/éi/i, eu, éu, o, ó/óu/u 
 
-# Fonetisk
+### Fonetisk
 
 |              | Fremre       | Sentralt      | Bakre        |
 |--------------|-------------|--------------|-------------|
@@ -17,7 +17,7 @@ a, á, e, é/éi/i, eu, éu, o, ó/óu/u
 | **Åpen-halvåpen** | æ        |              | ɐ         |
 | **Åpen**    | a        | ɑ            | ɒ         |
 
-# Fonologisk/ortografisk
+### Fonologisk/ortografisk
 
 |              | Fremre       | Sentralt      | Bakre        |
 |--------------|-------------|--------------|-------------|
