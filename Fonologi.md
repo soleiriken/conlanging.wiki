@@ -17,7 +17,16 @@ a, á, e, é/éi/i, eu, éu, o, ó/óu/u
 | **Åpen-halvåpen** | æ        |              | ɐ         |
 | **Åpen**    | a        | ɑ            | ɒ         |
 
-### Fonologisk/ortografisk
+
+### Fonologisk
+
+|              | Fremre       | Sentralt      | Bakre        |
+|--------------|-------------|--------------|-------------|
+| **Lukket**        | i   y     |         |  u      |
+| **Halvåpen** | e  ø     |       |   o       |
+| **Åpen**    |        |           |  a      |
+
+### Ortografisk
 
 |              | Fremre       | Sentralt      | Bakre        |
 |--------------|-------------|--------------|-------------|
