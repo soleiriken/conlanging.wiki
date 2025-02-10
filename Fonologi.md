@@ -4,7 +4,7 @@
 
 ## Monoftonger
 
-a, á, e, é/éi/i, eu, éu, o, ó/óu/u 
+a, á, e, é/éi/(ié)i, eu, éu, o, ó/óu/(uó)u 
 
 ### Fonetisk
 
