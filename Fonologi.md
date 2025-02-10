@@ -30,7 +30,7 @@ a, á, e, é/éi/(ié)i, eu, éu, o, ó/óu/(uó)u
 
 |              | Fremre urunda | Fremre runda       | Bakre   |
 |--------------|-------------|--------------|-------------|
-| **Lukket**        | é,éi,i   éu     |         |  ó,óu,u      |
+| **Lukket**        | é,éi,(ié)i       |  ´éu       |  ó,óu,(uó)u      |
 | **Halvåpen-lukket** | e    |  eu      |   o       |
 | **Åpen-halvåpen** | æ        |              | ɐ         |
 | **Åpen**    | a        | ɑ            | ɒ         |
