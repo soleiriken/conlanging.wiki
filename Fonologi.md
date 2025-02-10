@@ -28,12 +28,10 @@ a, á, e, é/éi/(ié)i, eu, éu, o, ó/óu/(uó)u
 
 ### Ortografisk
 
-|              | Fremre       | Sentralt      | Bakre        |
+|              | Fremre urunda | Fremre runda       | Bakre   |
 |--------------|-------------|--------------|-------------|
 | **Lukket**        | é,éi,i   éu     |         |  ó,óu,u      |
-| **Nesten lukket** | i      |              | u         | --Denne raden kan fjernes
-| **Halvåpen-lukket** | e  eu  | ɘ  ɵ        |   o       |
-| **Halvåpen** | e  eu      | ɜ  ɞ        | ʌ  o       |
+| **Halvåpen-lukket** | e    |  eu      |   o       |
 | **Åpen-halvåpen** | æ        |              | ɐ         |
 | **Åpen**    | a        | ɑ            | ɒ         |
 
