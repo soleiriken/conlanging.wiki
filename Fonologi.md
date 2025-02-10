@@ -8,7 +8,7 @@ a, á, e, é/éi/(ié)i, eu, éu, o, ó/óu/(uó)u
 
 ### Fonetisk
 
-|              | Fremre urunda | Fremdre runda       | Bakre   |
+|              | Fremre urunda | Fremre runda       | Bakre   |
 |--------------|-------------|--------------|-------------|
 | **Lukket**        | i:      |  y:      |   u:       |
 | **Nesten lukket** | ɪ      |              | ʊ         |
@@ -20,10 +20,10 @@ a, á, e, é/éi/(ié)i, eu, éu, o, ó/óu/(uó)u
 
 ### Fonologisk
 
-|              | Fremre urunda | Fremdre runda       | Bakre   |
+|              | Fremre urunda | Fremre runda       | Bakre   |
 |--------------|-------------|--------------|-------------|
-| **Lukket**        | i   y     |         |  u      |
-| **Halvåpen** | e  ø     |       |   o       |
+| **Lukket**        | i        |   y      |  u      |
+| **Halvåpen** | e     |    ø   |   o       |
 | **Åpen**    |        |           |  a      |
 
 ### Ortografisk
