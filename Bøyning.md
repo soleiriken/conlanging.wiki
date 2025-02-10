@@ -1,5 +1,6 @@
 
-# Oppsummert system for [substantiv](https://github.com/soleiriken/conlanging/wiki/substantiv) og [verb]
+Oppsummert system for (substantiv) og [verb]
+
 Form | Tellbare substantiv | Utellelige substantiv | Aktive verb | Stative verb
 -- | -- | -- | -- | --
 Kort vokal (umarkert) | ubestemt | massebetydning (ubestemt) | vanemessig handling | nåværende tilstand
