@@ -1,5 +1,4 @@
-
-Oppsummert system for (substantiv) og [verb]
+Oppsummert system for [substantiv](substantiv) og [verb](verb)
 
 Form | Tellbare substantiv | Utellelige substantiv | Aktive verb | Stative verb
 -- | -- | -- | -- | --
