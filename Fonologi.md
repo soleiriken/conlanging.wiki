@@ -20,9 +20,8 @@ a, á, e, é/éi/i, eu, éu, o, ó/óu/u
 
 ### Fonologisk
 
-|              | Urunda       | Runda       |   |
-|              |             | Fremre        | Bakre
-|--------------|-------------|--------------|-------------|
+|              | **Urunda**       | **Runda**       |   |
+|              |             | _Fremre_        | _Bakre_
 | **Lukket**        | i   y     |         |  u      |
 | **Halvåpen** | e  ø     |       |   o       |
 | **Åpen**    |        |           |  a      |
