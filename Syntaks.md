@@ -1,3 +1,10 @@
-# Kasuspartikler for nominalfrasee
+# Kasuspartikler
 
-# Moduspartikler for finitte verbalfraser
+Kasuspartikler benyttes for nominalfraser.
+
+
+
+# Moduspartikler
+
+Moduspartikler benyttes for finitte verbalfraser.
+
