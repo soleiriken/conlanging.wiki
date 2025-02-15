@@ -38,6 +38,12 @@ ka
 
 Interrogativpartikkelen kan også brukes nominalt, da i betydningen 'hva'. 
 
+`ke` og `ko` betyr hvem og hvilken.
+
+tó ké?
+hvem er du?
+
+mé tó óm sé va
 
 
 ##
