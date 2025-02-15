@@ -45,3 +45,31 @@ au, ou
 ## Umarkerte og markerte vokaler
 
 e/é eu/éu o/ó
+
+
+
+
+# Alternativ
+
+a
+au
+ai
+
+ia
+ua
+
+e      é  [i]
+eu [ø] éu [y]
+ei     éi [i]
+
+ie     ié [*i]
+ue     ué 
+
+o
+ou
+oi
+
+io  ió
+uo  uó [u]
+
+
