@@ -1,13 +1,16 @@
 # Kasuspartikler
 
-Kasuspartikler benyttes for nominalfraser.
+umarkerte nominaler brukes for (nominativ/absolutiv)
 
-direkte (nominativ/absolutiv)
-oblik (akkusativ/ergativ)
-genitiv
+Kasuspartikler benyttes for markerte nominalfraser
+
+mat spise
+
+## genitiv
+
 lativ (mål/purpose)
 lokativ
-ablativ (kilde/instrument/agent/purpose)
+ablativ/ergativ (kilde/instrument/agent/purpose)
 
 
 # Moduspartikler
